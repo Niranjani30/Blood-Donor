@@ -1,0 +1,45 @@
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, links right */
+  background-color: #b30000;
+  padding: 10px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  flex-wrap: wrap;
+  position: relative;
+}
+
+/* Logo */
+.nav-logo img {
+  height: 40px;        /* small size */
+  width: 40px;         /* square */
+  object-fit: contain; /* maintain aspect ratio */
+  border-radius: 8px;  /* optional rounded corners */
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-card {
+  margin: 0 10px;
+  padding: 8px 16px;
+  background-color: #fff;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-card a {
+  text-decoration: none;
+  color: #b30000;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.nav-card:hover {
+  background-color: #ffe6e6;
+  transform: translateY(-2px);
+}

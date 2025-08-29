@@ -1,0 +1,56 @@
+.donar-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.donar-content h2 {
+  color: #b30000;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+.donar-content p {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 16px;
+}
+
+.donar-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.donar-form input,
+.donar-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.donar-form input:focus,
+.donar-form textarea:focus {
+  border-color: #b30000;
+}
+
+.donar-form button {
+  padding: 12px;
+  background-color: #b30000;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donar-form button:hover {
+  background-color: #800000;
+}
